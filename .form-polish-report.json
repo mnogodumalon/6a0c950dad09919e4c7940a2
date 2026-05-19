@@ -1,0 +1,28 @@
+{
+  "entities": {
+    "Kunden": {
+      "placeholders_set": 7,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdatenverwaltung (Kontaktdaten, Adresse) — keine numerischen Felder, keine berechenbaren Größen"
+    },
+    "Katzen": {
+      "placeholders_set": 6,
+      "defaults_keys": ["geschlecht"],
+      "computed_keys": [],
+      "reason": "Stammdaten einer Katze — nur applookup zu Kunde, ein Geburtsdatum; kein dateDiff-Paar vorhanden, nichts berechenbar"
+    },
+    "Zusatzleistungen": {
+      "placeholders_set": 3,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Stammdaten für Zusatzleistungen — isolierte Felder (Name, Beschreibung, Preis), keine Beziehungen zu anderen Feldern im Form"
+    },
+    "Buchungen": {
+      "placeholders_set": 8,
+      "defaults_keys": ["ankunftsdatum", "abreisedatum"],
+      "computed_keys": ["_buchung_dauer_nächte", "gesamtpreis"],
+      "reason": "Aufenthalts-Entity (Buchung): Datumspaar (ankunftsdatum/abreisedatum) mit virtueller Nächte-Dauer als Pflicht, multilookup auf Zusatzleistungen mit Preis-Target → sumOver-computed für gesamtpreis (Summe aller Zusatzleistungen)"
+    }
+  }
+}

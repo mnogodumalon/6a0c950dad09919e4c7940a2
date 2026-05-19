@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "kunden",
+      "app_id": "6a0c94ea75a0f54948191adc",
+      "path": "/rest/apps/6a0c94ea75a0f54948191adc/records",
+      "allowed_fields": [
+        "vorname",
+        "nachname",
+        "telefon",
+        "email",
+        "strasse",
+        "hausnummer",
+        "plz",
+        "ort"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Kunden — Formular"
+    },
+    {
+      "entity": "katzen",
+      "app_id": "6a0c94f27a84104b6a5e1822",
+      "path": "/rest/apps/6a0c94f27a84104b6a5e1822/records",
+      "allowed_fields": [
+        "katzenname",
+        "rasse",
+        "geburtsdatum",
+        "geschlecht",
+        "besonderheiten"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Katzen — Formular"
+    },
+    {
+      "entity": "zusatzleistungen",
+      "app_id": "6a0c94f4d783ffd31437465c",
+      "path": "/rest/apps/6a0c94f4d783ffd31437465c/records",
+      "allowed_fields": [
+        "leistungsname",
+        "beschreibung",
+        "preis"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Zusatzleistungen — Formular"
+    },
+    {
+      "entity": "buchungen",
+      "app_id": "6a0c94f47af10e826fbfe80f",
+      "path": "/rest/apps/6a0c94f47af10e826fbfe80f/records",
+      "allowed_fields": [
+        "ankunftsdatum",
+        "abreisedatum",
+        "unterkunftstyp",
+        "zusatzleistungen",
+        "gesamtpreis",
+        "notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Buchungen — Formular"
+    }
+  ]
+}
