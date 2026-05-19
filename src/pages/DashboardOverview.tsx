@@ -104,6 +104,23 @@ export default function DashboardOverview() {
 
   return (
     <div className="space-y-6">
+      {/* Intent Navigation */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        <a
+          href="#/intents/neue-buchung"
+          className="bg-card border border-border border-l-4 border-l-primary rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow flex items-center gap-3 overflow-hidden"
+        >
+          <div className="w-9 h-9 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
+            <IconCalendar size={18} className="text-primary" />
+          </div>
+          <div className="flex-1 min-w-0">
+            <div className="font-semibold text-sm truncate">Neue Buchung</div>
+            <div className="text-xs text-muted-foreground truncate">Kunde → Katze → Leistungen → Details</div>
+          </div>
+          <IconChevronRight size={16} className="text-muted-foreground shrink-0" />
+        </a>
+      </div>
+
       {/* Header */}
       <div className="flex items-center justify-between flex-wrap gap-3">
         <div>
